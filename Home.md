@@ -7,20 +7,9 @@ Successfully made it to auto-remove virus from pen-drive & Infected PC ,no need 
 ![](https://1.bp.blogspot.com/-nHOhh5QsYvk/WF6GEN4B3II/AAAAAAAABOY/32qaUKxVjIois-fTM1wVio2Eov6M2tI4QCLcB/s1600/Capture.JPG)
 
  
-
 And Please Consider Donating,for this project,if you feels I deserve some help from you. use the buy now button on left side 
 
 Its my first simple software on Windows platform,previously I was On Symbian Phone(that was easy), SOFTPEDIA hosted it on their site  x-)     
-
-
-
- 
-
-
-
- 
-
-
 
 change log: at
 
@@ -43,19 +32,3 @@ Vs 2.2
 6.theres exe file deleter will let you delete exe files in ur usb drive if u find anything suspecious.
 
 and adding more……
-
-Download:  
-
-   DOWNLOAD Vs 2.2.5
-
- 
-
-Donate to Boost
-
-
-Make your payments with PayPal. It is free, secure, effective.
- VS 2.2 working  on winxp,will work on all windows
-
-showing newfolder.exe autorun.exe,shortcut,regsvr.exe,cmd,taskmanger killer
-
-virus removal
